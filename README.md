@@ -24,6 +24,6 @@ I built the site with JavaScript, Three.js, WebGL and Vite. A single canvas rend
 
 ## About this repository
 
-This repository holds the earlier public build. Its [Pages entry point](https://karan-codes67.github.io/Interactive-Portfolio/) forwards visitors to [karanmahadik19.github.io](https://karanmahadik19.github.io/), preserving section links and query parameters when JavaScript is enabled.
+This repository holds the earlier public build. Its [Pages entry point](https://karan-codes67.github.io/) forwards visitors to [karanmahadik19.github.io](https://karanmahadik19.github.io/), preserving section links and query parameters when JavaScript is enabled.
 
 The [current deployment repository](https://github.com/karanmahadik19/karanmahadik19.github.io) contains the files served to visitors. I keep the development project private.
